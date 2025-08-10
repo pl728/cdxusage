@@ -1,0 +1,33 @@
+#!/usr/bin/env node
+
+const path = require('path');
+const { analyzeUsage } = require(path.join(__dirname, '..', 'index.js'));
+
+// Parse command line arguments
+const command = process.argv[2] || 'daily';
+
+switch (command) {
+  case 'daily':
+    analyzeUsage();
+    break;
+  case 'help':
+  case '--help':
+  case '-h':
+    console.log(`
+Usage: cdxusage [command]
+
+Commands:
+  daily         Show daily usage report (default)
+  help          Show this help message
+
+Examples:
+  cdxusage           # Show daily usage
+  cdxusage daily     # Show daily usage
+  cdxusage help      # Show help
+    `);
+    break;
+  default:
+    console.error(`Unknown command: ${command}`);
+    console.error('Run "cdxusage help" for usage information.');
+    process.exit(1);
+}

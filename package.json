@@ -1,0 +1,39 @@
+{
+  "name": "cdxusage",
+  "version": "1.0.0",
+  "description": "Usage analysis tool for OpenAI Codex CLI",
+  "main": "index.js",
+  "bin": {
+    "cdxusage": "./bin/cdxusage"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "codex",
+    "openai",
+    "usage",
+    "cli",
+    "analytics",
+    "tokens"
+  ],
+  "author": "patrick",
+  "license": "MIT",
+  "dependencies": {
+    "cli-table3": "^0.6.3",
+    "glob": "^11.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/cdxusage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/cdxusage/issues"
+  },
+  "homepage": "https://github.com/username/cdxusage#readme"
+}
